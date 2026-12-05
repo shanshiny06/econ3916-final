@@ -5,7 +5,7 @@
 
 | | |
 |---|---|
-| 📊 **Live dashboard** | [[DASHBOARD_URL](https://shanshiny06-econ3916-final-app-399xpd.streamlit.app/)]([DASHBOARD_URL](https://shanshiny06-econ3916-final-app-399xpd.streamlit.app/)) |
+| 📊 **Live dashboard** | [[DASHBOARD_URL](https://shanshiny06-econ3916-final-app-399xpd.streamlit.app/)]
 | 🎥 **3-minute video** | [VIDEO_URL](VIDEO_URL) |
 
 ## The question

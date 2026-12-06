@@ -5,8 +5,16 @@
 
 | | |
 |---|---|
-| 📊 **Live dashboard** | [[DASHBOARD_URL](https://shanshiny06-econ3916-final-app-399xpd.streamlit.app/)]
-| 🎥 **3-minute video** | [VIDEO_URL](VIDEO_URL) |
+| 📊 **Live dashboard** | [shanshiny06-econ3916-final-app-399xpd.streamlit.app](https://shanshiny06-econ3916-final-app-399xpd.streamlit.app/) |
+| 🎥 **3-minute video** | [youtu.be/fhMdSTjbznQ](https://youtu.be/fhMdSTjbznQ) |
+
+## Video
+
+[Watch the 3-minute brief](https://youtu.be/fhMdSTjbznQ)
+
+## Q&A
+
+Questions and answers are in the [Issues tab](../../issues).
 
 ## The question
 
